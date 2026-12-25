@@ -1,6 +1,0 @@
-{
-  "name": "NagarDraft",
-  "description": "Telangana BuildNow CAD drafting, guided marking, G.O.Ms.No.168 zone compliance, AI plan preparation, and municipal approval report studio with AutoCAD-ready DXF export.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
